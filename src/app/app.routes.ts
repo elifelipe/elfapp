@@ -86,5 +86,18 @@ export const routes: Routes = [
     path: 'pages/privacy-policy-dinee-garcom',
     redirectTo: 'pages/politica-privacidade-dinee-garcom'
   },
+  {
+    path: 'pages/politica-privacidade-dinee-entregadores',
+    component: PrivacyPolicyPageComponent,
+    data: {
+      appName: 'Dinee entregadores',
+      policyFile: 'politica-privacidade-dinee-entregadores.html',
+      frameTitle: 'Politica de Privacidade do aplicativo Dinee entregadores'
+    }
+  },
+  {
+    path: 'pages/privacy-policy-dinee-entregadores',
+    redirectTo: 'pages/politica-privacidade-dinee-entregadores'
+  },
   { path: '**', redirectTo: '' }
 ];
